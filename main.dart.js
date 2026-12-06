@@ -84444,14 +84444,14 @@ return null},
 $S:72}
 A.yj.prototype={
 P(a){var s=null
-return new A.d5(new A.aX(s,Math.min(340,A.co(a,B.bR,t.w).w.a.b-100),A.aZ(A.a([B.a0U,B.D,A.dA(A.fx(A.ai(this.c,s,s,s,B.ae,s),s,s,s,s,B.L),1),B.D,A.aU(44,!1,"Close",104,new A.ave(a))],t.p),B.t,B.j,B.r),s),680,s,!1,!0,s)}}
+return new A.d5(new A.aX(s,Math.min(340,A.co(a,B.bR,t.w).w.a.b-100),A.aZ(A.a([B.a0V,B.D,A.dA(A.fx(A.ai(this.c,s,s,s,B.ae,s),s,s,s,s,B.L),1),B.D,A.aU(44,!1,"Close",104,new A.ave(a))],t.p),B.t,B.j,B.r),s),680,s,!1,!0,s)}}
 A.ave.prototype={
 $0(){A.bP(this.a,!1).bu(null)
 return null},
 $S:0}
 A.xS.prototype={
 P(a){var s=null,r=$.a0.U(new A.fz(s,s),t.QX),q=$.a0.U(new A.as(!1,s,t.R),t.G),p=A.j4(!0,!1,r,!0,s,"What happened?",!0,s,s,s,s,s,B.bW,B.b9,s,s,B.a7),o=q.gm()?"Copied":"Copy feedback"
-return new A.d5(A.aZ(A.a([B.a08,B.G,B.a0T,B.D,p,B.D,A.aU(44,!1,o,104,new A.atv(r,q)),B.G,A.aU(44,!1,"Close",104,new A.atw(a))],t.p),B.t,B.j,B.u),460,s,!0,!1,s)}}
+return new A.d5(A.aZ(A.a([B.a08,B.G,B.a0U,B.D,p,B.D,A.aU(44,!1,o,104,new A.atv(r,q)),B.G,A.aU(44,!1,"Close",104,new A.atw(a))],t.p),B.t,B.j,B.u),460,s,!0,!1,s)}}
 A.atv.prototype={
 $0(){var s=0,r=A.o(t.H),q=this
 var $async$$0=A.k(function(a,b){if(a===1)return A.l(b,r)
@@ -84480,7 +84480,7 @@ k=a1.gm()
 j=b6?a0:new A.a1w(a1,l,a2,b3,b7,c1)
 p.push(new A.n0(l+" \xb7 "+n,j,36,104,k===l,a0))}p.push(b8.$2("Import library",new A.a1H(a,c6,c7)))
 p.push(b8.$3$enabled("Export library",new A.a1x(a9),a9.gba(a9)))
-a1=A.a([B.a0v,B.W,a5,B.W,B.a10,B.G,A.eA(B.E,p,B.a9,B.E,8,8)],q)
+a1=A.a([B.a0v,B.W,a5,B.W,B.a11,B.G,A.eA(B.E,p,B.a9,B.E,8,8)],q)
 if(c5!=null){a5=A.a([B.aV],q)
 if(b3)a5.push(new A.eH(B.b7,a0,a0,b8.$2("Refresh hardware slots",new A.a1z(c1,s)),a0))
 if(b3)a5.push(B.G)
@@ -84887,7 +84887,7 @@ i=A.a([],t.Si)
 for(h=1;h<=16;++h)i.push(new A.cT("MIDI CH "+h,h))
 k=A.po(40,j,i,g,new A.a3m(d),k,g,t.S)
 e=e?"Enable CFW Stock MIDI":"Disconnect MIDI controls"
-B.b.v(l,A.a([B.a14,B.aV,A.eA(B.E,A.a([k,A.aU(44,!1,e,104,!r||b.O($.ay(),s)?g:new A.a3n(b,f,d))],m),B.mi,B.E,8,8),B.aV],m))}l.push(n.$1(B.Og))
+B.b.v(l,A.a([B.a15,B.aV,A.eA(B.E,A.a([k,A.aU(44,!1,e,104,!r||b.O($.ay(),s)?g:new A.a3n(b,f,d))],m),B.mi,B.E,8,8),B.aV],m))}l.push(n.$1(B.Og))
 if(o)B.b.v(l,A.a([B.W,n.$1(B.OI),B.W,n.$1(B.NQ)],m))
 l.push(B.G)
 l.push(A.ai(p?"Scene mode needs scenes in the preset. Check the active mode on the pedal.":"Press a scene again for Base. FS1 and FS2 toggle saved Stomp groups.",g,g,g,B.y,g))
@@ -85221,7 +85221,7 @@ A.L8.prototype={
 P(a){return new A.d5(A.rr(new A.a5f(this)),440,B.JH,!1,!1,null)}}
 A.a5f.prototype={
 $2(a,b){var s=null,r=this.a,q=t.p
-return A.fx(new A.er(new A.ao(0,1/0,0,Math.max(b.d,220)),A.aZ(A.a([B.a15,B.fh,A.tD(B.e7,36,!0,!1,r.e,16,B.NO,r.d,t.Fv),B.D,new A.hw(1,B.bX,new A.aX(s,300,r.c,s),s),new A.br(B.Jn,A.bG(A.a([A.aU(44,!1,"Rescan",104,r.f),B.cq,A.aU(44,!1,"Cancel",104,new A.a5e(a))],q),B.p,B.c_,B.r),s)],q),B.t,B.j,B.u),s),s,s,B.nc,s,B.L)},
+return A.fx(new A.er(new A.ao(0,1/0,0,Math.max(b.d,220)),A.aZ(A.a([B.a16,B.fh,A.tD(B.e7,36,!0,!1,r.e,16,B.NO,r.d,t.Fv),B.D,new A.hw(1,B.bX,new A.aX(s,300,r.c,s),s),new A.br(B.Jn,A.bG(A.a([A.aU(44,!1,"Rescan",104,r.f),B.cq,A.aU(44,!1,"Cancel",104,new A.a5e(a))],q),B.p,B.c_,B.r),s)],q),B.t,B.j,B.u),s),s,s,B.nc,s,B.L)},
 $S:124}
 A.a5e.prototype={
 $0(){A.bP(this.a,!1).bu(null)
@@ -85352,7 +85352,7 @@ $0(){return this.a.rA(this.b,this.c)},
 $S:0}
 A.awS.prototype={
 $1(a){var s=t.p
-return new A.d5(A.aZ(A.a([B.a0X,B.D,B.a0Y,B.dr,A.bG(A.a([A.aU(44,!1,"Cancel",104,new A.awQ(a)),B.cq,A.aU(44,!0,"Reset",104,new A.awR(a))],s),B.p,B.c_,B.r)],s),B.t,B.j,B.u),360,null,!0,!1,null)},
+return new A.d5(A.aZ(A.a([B.a0Y,B.D,B.a0Z,B.dr,A.bG(A.a([A.aU(44,!1,"Cancel",104,new A.awQ(a)),B.cq,A.aU(44,!0,"Reset",104,new A.awR(a))],s),B.p,B.c_,B.r)],s),B.t,B.j,B.u),360,null,!0,!1,null)},
 $S:46}
 A.awQ.prototype={
 $0(){A.bP(this.a,!1).bu(!1)
@@ -85377,7 +85377,7 @@ r="Auto \xb7 "+(r==null?"detecting\u2026":r)
 s=r}else s="Manual"
 r=t.p
 q=A.a([A.bG(A.a([B.a0h,B.fi,A.ai(s,p,p,p,B.a8.e_(B.bm),p)],r),B.p,B.j,B.r),B.W],r)
-if(l&&m===B.aj)B.b.v(q,A.a([B.a0W,B.G],r))
+if(l&&m===B.aj)B.b.v(q,A.a([B.a0X,B.G],r))
 l=l?B.aj:o
 q.push(A.tD(B.e7,34,!0,!1,new A.asS(b),16,B.OD,l,n))
 return A.aZ(q,B.t,B.j,B.u)}}
@@ -85417,7 +85417,7 @@ l=A.a([B.G,A.ai(l,k,k,k,B.y,k)],o)
 if(m&&f!=="1.1.5")B.b.v(l,A.a([B.aV,new A.eH(B.b7,k,k,A.aU(36,!1,"Use CFW 1.1.5",230,h.gm()||p?k:new A.atz(b,a)),k),B.W],o))
 B.b.v(q,l)}h=!1
 if(j){m=e==null
-if((m?k:e.a)===!0)h=(m?k:e.d.i(0,"IR"))===!0}if(h)B.b.v(q,A.a([B.W,B.a17],o))
+if((m?k:e.a)===!0)h=(m?k:e.d.i(0,"IR"))===!0}if(h)B.b.v(q,A.a([B.W,B.a18],o))
 if(j){j=d.geE()
 j=j.cg(j,new A.atA())}else j=!1
 if(j)B.b.v(q,A.a([B.W,B.a0R],o))
@@ -85897,7 +85897,7 @@ return new A.hd(new A.n1(d!==0,s,e.at,!1,f),c.a,f)
 case 2:r=c.x
 if(r==null)r=B.bc
 s=J.aA(r)
-if(s.gT(r))return new A.hd(B.a1_,c.a,f)
+if(s.gT(r))return new A.hd(B.a10,c.a,f)
 s=B.e.b9(B.d.dQ(d),0,s.gB(r)-1)
 q=A.a([],t.Si)
 for(p=A.ef(r,0,t.N),o=J.ak(p.a),p=p.b,n=new A.dN(o,p);n.p();){m=n.c
@@ -86042,7 +86042,7 @@ for(a4=c.a.a,a5=0;a5<5;++a5)a3[a5]=(B.c.ec(a4.toLowerCase(),".wav")?416:901)+a5
 a4=a3.length
 a6=0
 for(;a6<a3.length;a3.length===a4||(0,A.w)(a3),++a6){a7=a3[a6]
-a2.push(new A.cT(a7>=901?"NAM \xb7 User Profile "+(a7-900):"IR \xb7 User IR "+(a7-415),a7))}j.push(new A.br(B.Jh,A.aZ(A.a([a1,B.zT,new A.tC(b,a2,new A.af1(c,a9),a8,a8,!a0,40,a8,f)],k),B.t,B.j,B.r),a8))}if(J.lC(a9.gm()))j.push(B.a0Z)
+a2.push(new A.cT(a7>=901?"NAM \xb7 User Profile "+(a7-900):"IR \xb7 User IR "+(a7-415),a7))}j.push(new A.br(B.Jh,A.aZ(A.a([a1,B.zT,new A.tC(b,a2,new A.af1(c,a9),a8,a8,!a0,40,a8,f)],k),B.t,B.j,B.r),a8))}if(J.lC(a9.gm()))j.push(B.a1_)
 if(s.gm()!=null)j.push(A.ai("Captured snapshot \xb7 "+s.gm().b.a+" slots. Reopening Backup reads a new snapshot.",a8,a8,a8,B.y,a8))
 j=A.dA(A.fx(A.aZ(j,B.t,B.j,B.r),a8,a8,a8,a8,B.L),1)
 i=q.gm()
@@ -86052,7 +86052,7 @@ h=A.aU(44,!1,"Close",104,r.gm()?a8:new A.af2(b0))
 g=r.gm()?"Reading\u2026":"Export backup"
 if(!r.gm()){r=t.y
 r=!b1.O($.bj(),r)||b1.O($.cL(),r)}else r=!0
-return A.jQ(!m,new A.d5(new A.aX(a8,l,A.aZ(A.a([B.a11,B.G,B.a19,B.D,j,B.D,i,B.D,A.eA(B.cA,A.a([h,A.aU(44,!0,g,104,r?a8:new A.af3(n,p,b1,o,s,a9,q))],k),B.a9,B.E,8,8)],k),B.t,B.j,B.r),a8),680,a8,!1,!1,a8),a8,t.z)}}
+return A.jQ(!m,new A.d5(new A.aX(a8,l,A.aZ(A.a([B.a12,B.G,B.a19,B.D,j,B.D,i,B.D,A.eA(B.cA,A.a([h,A.aU(44,!0,g,104,r?a8:new A.af3(n,p,b1,o,s,a9,q))],k),B.a9,B.E,8,8)],k),B.t,B.j,B.r),a8),680,a8,!1,!1,a8),a8,t.z)}}
 A.aeY.prototype={
 $0(){return this.a.l($.bf(),t.U)},
 $S:619}
@@ -86672,7 +86672,7 @@ l=J.aA(c1)
 if(l.gba(c1)){k=A.a([B.D,B.a0c,B.a0j],f)
 for(l=l.gM(c1);l.p();){c2=l.gC()
 h=J.aA(c2)
-k.push(a9.$2("Export "+A.j(J.b1(J.b1(J.b1(h.i(c2,"backup"),"presets"),0),"label"))+" \xb7 "+A.j(h.i(c2,"id")),new A.agh(c2)))}B.b.v(m,k)}if(c0.gba(c0)){l=A.a([B.D,B.a12],f)
+k.push(a9.$2("Export "+A.j(J.b1(J.b1(J.b1(h.i(c2,"backup"),"presets"),0),"label"))+" \xb7 "+A.j(h.i(c2,"id")),new A.agh(c2)))}B.b.v(m,k)}if(c0.gba(c0)){l=A.a([B.D,B.a13],f)
 for(k=c0.gbG(),k=k.gM(k);k.p();){h=k.gC()
 B.b.v(l,A.a([B.W,A.ai("P"+A.j(h.a)+" \xb7 "+A.j(J.b1(h.b,c6)),c5,c5,c5,B.ae,c5),new A.j9(B.E,8,B.E,8,B.a9,A.a([a9.$2("Keep local draft",new A.agj(s,h,d0)),a9.$2("Export draft",new A.agk(h))],f),c5)],f))}B.b.v(m,l)}m.push(B.D)
 for(l=J.ak(b9),k=t.f;l.p();){b8=l.gC()
@@ -87401,7 +87401,7 @@ if(p==null)p="1.0.0"
 r=q?s:r.d
 if(r==null)r="\u2026"
 q=t.p
-return A.aZ(A.a([B.a0D,B.G,A.ai("V"+p+" \xb7 build "+r+" \xb7 KJH Productions",s,s,s,B.y,s),B.D,B.a1b,B.D,B.a18,B.D,A.eA(B.E,A.a([A.aU(44,!1,"SonicMaster source",104,new A.ah8()),A.aU(44,!1,"PocketEdit reference",104,new A.ah9())],q),B.a9,B.E,8,8)],q),B.t,B.j,B.u)}}
+return A.aZ(A.a([B.a0D,B.G,A.ai("V"+p+" \xb7 build "+r+" \xb7 KJH Productions",s,s,s,B.y,s),B.D,B.a1b,B.D,B.a0T,B.D,A.eA(B.E,A.a([A.aU(44,!1,"SonicMaster source",104,new A.ah8()),A.aU(44,!1,"PocketEdit reference",104,new A.ah9())],q),B.a9,B.E,8,8)],q),B.t,B.j,B.u)}}
 A.ah8.prototype={
 $0(){return A.qH(B.EU)},
 $S:0}
@@ -87435,7 +87435,7 @@ $0(){this.a.pS()
 return null},
 $S:0}
 A.Xw.prototype={
-P(a){var s=null,r=A.dn(a),q=t.p,p=A.a([B.LN,B.aW,B.a1a,B.G,B.a16],q)
+P(a){var s=null,r=A.dn(a),q=t.p,p=A.a([B.LN,B.aW,B.a1a,B.G,B.a17],q)
 if(this.c)B.b.v(p,A.a([B.e8,A.aU(44,!0,"Fullscreen",104,this.d),B.G,A.ai("Fullscreen also turns the screen when auto-rotate is off.",s,s,s,B.a8.e_(B.cc),B.aP)],q))
 else B.b.v(p,A.a([B.G,A.ai("If the screen does not turn, switch off the rotation lock.",s,s,s,B.a8.e_(B.cc),B.aP)],q))
 return A.aJ2(new A.lQ(B.cd,!0,A.fE(A.fx(new A.er(B.CC,new A.hJ(A.aZ(p,B.p,B.j,B.u),r.k2,16,!1,s),s),s,r.k1,s,s,B.L),s,s),s))}}
@@ -87473,7 +87473,7 @@ r=j.gbt()
 o=b.i(0,j)
 if(o==null)o="name not loaded"
 B.b.v(g,A.a([B.a03,B.W,a2,B.G,A.ai("Will replace "+r+": "+o+". Factory slots remain read-only.",d,d,d,B.a8,d),B.W,B.a02],l))
-a=!1}else B.b.v(g,A.a([A.ai("Save to "+j.gbt(),d,d,d,B.dw,d),B.W,B.a0V],l))
+a=!1}else B.b.v(g,A.a([A.ai("Save to "+j.gbt(),d,d,d,B.dw,d),B.W,B.a0W],l))
 if(p.gm()!=null){a2=p.gm()
 a2.toString
 B.b.v(g,A.a([B.aV,A.ai(a2,d,d,d,B.a8.e_(B.eu),d)],l))}e=A.aZ(g,B.t,B.j,B.u)
@@ -89117,7 +89117,7 @@ return new A.yt(s.e,s.r,null)},
 $S:673}
 A.aqm.prototype={
 $1(a){var s=null,r=t.p
-return new A.d5(A.aZ(A.a([A.ai("Clear User Profile "+(this.a.e+1)+"?",s,s,s,B.a2,s),B.D,B.a13,B.dr,A.bG(A.a([A.aU(44,!1,"Cancel",104,new A.aqk(a)),B.cq,A.aU(44,!0,"Clear",104,new A.aql(a))],r),B.p,B.c_,B.r)],r),B.t,B.j,B.u),360,s,!0,!1,s)},
+return new A.d5(A.aZ(A.a([A.ai("Clear User Profile "+(this.a.e+1)+"?",s,s,s,B.a2,s),B.D,B.a14,B.dr,A.bG(A.a([A.aU(44,!1,"Cancel",104,new A.aqk(a)),B.cq,A.aU(44,!0,"Clear",104,new A.aql(a))],r),B.p,B.c_,B.r)],r),B.t,B.j,B.u),360,s,!0,!1,s)},
 $S:46}
 A.aqk.prototype={
 $0(){A.bP(this.a,!1).bu(!1)
@@ -99184,23 +99184,23 @@ B.a0P=new A.aH("Keep a copy of the original file before replacing this slot.",nu
 B.a0Q=new A.aH("Current export is diagnostic stock data only on CFW; it cannot be restored as a full preset. Use the CFW editor for complete preset and setlist backups.",null,B.y,null,null,null,null,null)
 B.a0R=new A.aH("Current preset: A/B Chorus uses a different algorithm on CFW. Compare its Stereo option and consider a Flanger for the older sound.",null,B.y,null,null,null,null,null)
 B.a0S=new A.aH("User slots \xb7 range or performance order",null,B.bw,null,null,null,null,null)
-B.a0T=new A.aH("Write a short report, then copy it to share with KJH Productions. Only what you type is included; no presets or device logs are attached.",null,B.ae,null,null,null,null,null)
-B.a0U=new A.aH("Operation details",null,B.a2,null,null,null,null,null)
-B.a0V=new A.aH("Stores the live edit in Base, keeps the existing Scenes and verifies both after reloading.",null,B.dv,null,null,null,null,null)
-B.a0W=new A.aH("Smart Box is a shared connection name. Choose your pedal model to confirm it.",null,B.y,null,null,null,null,null)
-B.a0X=new A.aH("Reset to factory settings?",null,B.a2,null,null,null,null,null)
-B.a0Y=new A.aH("This restores all presets and settings to factory defaults. The pedal will reboot and disconnect.",null,B.a8,null,null,null,null,null)
-B.a0Z=new A.aH("No original files attached yet.",null,B.y,null,null,null,null,null)
-B.a1_=new A.aH("\u2014",null,null,null,null,null,null,null)
-B.a10=new A.aH("Originals stay in this session. Export the library to keep them.",null,B.y,null,null,null,null,null)
-B.a11=new A.aH("Backup User presets",null,B.a2,null,null,null,null,null)
-B.a12=new A.aH("Drafts from the last incomplete write \xb7 these are intended edits, not the overwritten originals",null,B.bw,null,null,null,null,null)
-B.a13=new A.aH("This erases the loaded clone profile.",null,B.a8,null,null,null,null,null)
-B.a14=new A.aH("Set the pedal to the CFW Stock MIDI map. Match its channel (All \u2192 1).",null,B.y,null,null,null,null,null)
-B.a15=new A.aH("Select a device",null,B.a2,null,null,null,null,null)
-B.a16=new A.aH("The Pocket Manager editor is laid out for a landscape screen.",null,B.a8,null,B.aP,null,null,null)
-B.a17=new A.aH("Current preset: CFW plays the IR after a Clone. A full-rig capture can sound like two cabs; compare with IR off in the CFW editor.",null,B.y,null,null,null,null,null)
-B.a18=new A.aH("Barlow and Roboto Mono: SIL OFL. Material icons: Apache 2.0. Independent KJH Productions editor.",null,B.y,null,null,null,null,null)
+B.a0T=new A.aH("Barlow and Roboto Mono: SIL OFL. Material icons: Apache 2.0. Logo based on Tabler Icons List Details, MIT.",null,B.y,null,null,null,null,null)
+B.a0U=new A.aH("Write a short report, then copy it to share with KJH Productions. Only what you type is included; no presets or device logs are attached.",null,B.ae,null,null,null,null,null)
+B.a0V=new A.aH("Operation details",null,B.a2,null,null,null,null,null)
+B.a0W=new A.aH("Stores the live edit in Base, keeps the existing Scenes and verifies both after reloading.",null,B.dv,null,null,null,null,null)
+B.a0X=new A.aH("Smart Box is a shared connection name. Choose your pedal model to confirm it.",null,B.y,null,null,null,null,null)
+B.a0Y=new A.aH("Reset to factory settings?",null,B.a2,null,null,null,null,null)
+B.a0Z=new A.aH("This restores all presets and settings to factory defaults. The pedal will reboot and disconnect.",null,B.a8,null,null,null,null,null)
+B.a1_=new A.aH("No original files attached yet.",null,B.y,null,null,null,null,null)
+B.a10=new A.aH("\u2014",null,null,null,null,null,null,null)
+B.a11=new A.aH("Originals stay in this session. Export the library to keep them.",null,B.y,null,null,null,null,null)
+B.a12=new A.aH("Backup User presets",null,B.a2,null,null,null,null,null)
+B.a13=new A.aH("Drafts from the last incomplete write \xb7 these are intended edits, not the overwritten originals",null,B.bw,null,null,null,null,null)
+B.a14=new A.aH("This erases the loaded clone profile.",null,B.a8,null,null,null,null,null)
+B.a15=new A.aH("Set the pedal to the CFW Stock MIDI map. Match its channel (All \u2192 1).",null,B.y,null,null,null,null,null)
+B.a16=new A.aH("Select a device",null,B.a2,null,null,null,null,null)
+B.a17=new A.aH("The Pocket Manager editor is laid out for a landscape screen.",null,B.a8,null,B.aP,null,null,null)
+B.a18=new A.aH("Current preset: CFW plays the IR after a Clone. A full-rig capture can sound like two cabs; compare with IR off in the CFW editor.",null,B.y,null,null,null,null,null)
 B.a19=new A.aH("All 50 User slots and your original IR/NAM files, together in one checksummed backup.",null,B.ae,null,null,null,null,null)
 B.a1a=new A.aH("Rotate your device to landscape",null,B.a2,null,B.aP,null,null,null)
 B.a1b=new A.aH("SonicMaster \xa9 2026 Andrii Klaptsov (Skyggedans), MIT. Workflow reference: PocketEdit by suckyble.",null,B.y,null,null,null,null,null)

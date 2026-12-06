@@ -3,7 +3,7 @@
   "channel": "preview",
   "version": "1.0.0",
   "buildNumber": "13",
-  "source": "2b969f7d059e6cab8dfdf138b8dc802c9730d456",
+  "source": "f90e8a7a59e3bdf38d1151dad0f689a37da36e80",
   "sourceBranch": "codex/cfw-115-preview",
   "sourceRepository": "kjhmusicproductions-collab/pocket-manager",
   "cfwTarget": "1.1.5",
@@ -14,5 +14,19 @@
   "cfwFullVersionTag": true,
   "logoSource": "Tabler Icons List Details",
   "logoSourceRevision": "61253b1946364dd4bb187b423eb43ff5b52ed8fd",
-  "bundleSha256": "bcf2046e06da5c6c213daa2deda18a8bb0bd75372013aece92cee6141aaf78db"
+  "bundleSha256": "4a61e779ffac5a2c27789c7aee09c086a58c9a85b0d5251cccb99c33a7f61955",
+  "setlistRangeEntry": "preset-manager",
+  "cfwMediaBanks": {
+    "ir": 10,
+    "clone": 10
+  },
+  "cloneOutputProfilesDb": [
+    0,
+    -8
+  ],
+  "cloneHeadroomBoostDb": [
+    0,
+    3,
+    6
+  ]
 }

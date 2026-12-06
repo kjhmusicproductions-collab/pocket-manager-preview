@@ -3,7 +3,7 @@
   "channel": "preview",
   "version": "1.0.0",
   "buildNumber": "13",
-  "source": "b6e73d8cd301eb71d6d1e6d02d46674361348ad3",
+  "source": "59981ad7ff077e0c54281720ca7df28aaef63374",
   "sourceBranch": "codex/cfw-115-preview",
   "sourceRepository": "kjhmusicproductions-collab/pocket-manager",
   "cfwTarget": "1.1.5",
@@ -14,7 +14,7 @@
   "cfwFullVersionTag": true,
   "logoSource": "Tabler Icons List Details",
   "logoSourceRevision": "61253b1946364dd4bb187b423eb43ff5b52ed8fd",
-  "bundleSha256": "5a4f5e243033bebb5cefd7d2ed3af9904bca180e2f3faf3676ae641f722b242c",
+  "bundleSha256": "c25a675928c0bf4d4ca7d6df3a4699a2ea6c6ad315f39207f6662880475e4939",
   "setlistRangeEntry": "preset-manager",
   "cfwMediaBanks": {
     "ir": 10,
@@ -38,5 +38,6 @@
     "Studio EQ",
     "Studio Delay",
     "Studio Verb"
-  ]
+  ],
+  "effectToggleAppearance": "black-gold"
 }

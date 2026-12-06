@@ -3,7 +3,7 @@
   "channel": "preview",
   "version": "1.0.0",
   "buildNumber": "13",
-  "source": "f90e8a7a59e3bdf38d1151dad0f689a37da36e80",
+  "source": "315b2c30fdd61f8faad1a84ec65e90570e63f969",
   "sourceBranch": "codex/cfw-115-preview",
   "sourceRepository": "kjhmusicproductions-collab/pocket-manager",
   "cfwTarget": "1.1.5",
@@ -14,7 +14,7 @@
   "cfwFullVersionTag": true,
   "logoSource": "Tabler Icons List Details",
   "logoSourceRevision": "61253b1946364dd4bb187b423eb43ff5b52ed8fd",
-  "bundleSha256": "4a61e779ffac5a2c27789c7aee09c086a58c9a85b0d5251cccb99c33a7f61955",
+  "bundleSha256": "93c14becf188ee207d3c56273d243c58251e6386af9f829be33d0c016125469e",
   "setlistRangeEntry": "preset-manager",
   "cfwMediaBanks": {
     "ir": 10,
@@ -28,5 +28,10 @@
     0,
     3,
     6
-  ]
+  ],
+  "mediaTints": {
+    "ir": "#A5BAF4",
+    "clone": "#E7AF63"
+  },
+  "presetDrawer": "opaque-below-toolbar"
 }

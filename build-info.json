@@ -3,11 +3,13 @@
   "channel": "preview",
   "version": "1.0.0",
   "buildNumber": "13",
-  "source": "e2f0c2daff992578448a9c84948f30b9964b954d",
+  "source": "cae4e126f4347a2240b763e42609a75b1080b390",
   "sourceBranch": "codex/cfw-115-preview",
   "sourceRepository": "kjhmusicproductions-collab/pocket-manager",
   "cfwTarget": "1.1.5",
   "hardwareVerified": false,
   "cfwSaveCurrentSlot": true,
-  "bundleSha256": "ae98c3f947ecb75fdd123f19874a3b209a7c704771bed1b9af63e3dd00825deb"
+  "effectSourceMarkers": true,
+  "managerSetlistRange": true,
+  "bundleSha256": "7a324e6b3afcb386ff9b36a7ab8f089c85530ee4edd518cf36b9bc7f0df7db16"
 }

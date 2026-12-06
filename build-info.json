@@ -3,7 +3,7 @@
   "channel": "preview",
   "version": "1.0.0",
   "buildNumber": "13",
-  "source": "84bff475af41d3342a7eab43cd964014bda2714a",
+  "source": "5eee819c0fc7a05e33d5b738adab884fd3361e5b",
   "sourceBranch": "codex/cfw-115-preview",
   "sourceRepository": "kjhmusicproductions-collab/pocket-manager",
   "cfwTarget": "1.1.5",
@@ -14,7 +14,7 @@
   "cfwFullVersionTag": true,
   "logoSource": "Tabler Icons List Details",
   "logoSourceRevision": "61253b1946364dd4bb187b423eb43ff5b52ed8fd",
-  "bundleSha256": "0eac6610253b817789f4cc4014d22fb6b0986147fc977d3246bfcd2c91cee503",
+  "bundleSha256": "3470a0ee25b7cecfae8582b875aea9cae5108288782ac109bd62bb29c275f759",
   "setlistRangeEntry": "preset-manager",
   "cfwMediaBanks": {
     "ir": 10,
@@ -40,5 +40,9 @@
     "Studio Verb"
   ],
   "effectToggleAppearance": "black-gold",
-  "cfwStudioSceneModelChanges": "preserve-switch-only-scenes"
+  "cfwStudioSceneModelChanges": "preserve-switch-only-scenes",
+  "cfwStudioDelaySceneMigration": [
+    "Mix",
+    "Feedback"
+  ]
 }
